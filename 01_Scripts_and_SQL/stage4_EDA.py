@@ -194,5 +194,16 @@ plt.tight_layout()
 plt.savefig("chart4_market.png", dpi=300)
 plt.show()
 
+# ==========================================
+# 11. Statistical Summary & Correlation Matrix
+# ==========================================
+numeric_cols = ["Sales", "Quantity", "Discount", "Profit", "Shipping.Cost"]
+
+print("\n--- Descriptive Statistics ---")
+print(df[numeric_cols].describe().round(2))
+
+print("\n--- Correlation Matrix ---")
+print(df[numeric_cols].corr().round(3))
+
 
 print("\nAll Stage 4 tasks completed successfully!")
